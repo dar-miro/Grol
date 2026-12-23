@@ -1,0 +1,265 @@
+html {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #2F2F2F;
+}
+header {
+    position: sticky;
+    top: 10px;
+
+    display: flex;
+    flex-direction: column;
+    background-color: #ffff;
+    padding: 16px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    gap: 16px;
+}
+header div {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+header section {
+    display: flex;
+    justify-content: space-between;
+}
+.filter{
+    appearance: none;
+}
+.manageButton{
+    display: flex;
+    flex-direction: row;
+    background-color: #DEDCD5;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 1.25rem; /*22*/
+    border: 3px solid #DEDCD5;
+}
+.manageButton div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#search-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+#search-input {
+    padding: 4px 4px 4px 16px;
+    border-radius: 10px;
+    border: 3px solid #DEDCD5;
+    color: #2F2F2F;
+    font-size: 1.25rem; /*22*/
+    width: 100%;
+}
+
+body {
+    background-color: #DEDCD5;
+}
+#container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+}
+#firstMsg {
+    justify-self: center;
+    color: hsl(0, 0%, 75%);
+}
+#grocery-list {
+    columns: 5;
+    column-gap: 12px;
+}
+.itemCard {
+    display: flex;
+    flex-direction: column;
+    break-inside: avoid;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    width: 100%;
+
+    gap: 10px;
+
+    background-color: #ffff;
+    padding: 16px;
+    border-radius: 20px;
+    z-index: 1;
+}
+#grocery-list.list-view {
+    columns: 2;
+}
+#grocery-list.list-view .itemCard {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.itemCard div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+#grocery-list.list-view img{
+    display: none;
+}
+.itemCard .tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.itemCard span {
+    font-size:  1rem;
+    padding: 6px 20px;
+    border-radius: 20px;
+}
+.itemCard small {
+    color: hsl(238, 100%, 82%);
+    font-size: 1rem;
+}
+.itemCard .comm {
+    color: hsl(0, 0%, 75%);
+}
+.itemCard strong {
+    font-size: 1.8rem;
+}
+.itemCard .itemImg {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+}
+.cardButton {
+    width: 40px;
+    height: 40px;
+    display: block;
+}
+.bought {
+    background-color: #DEDCD5;
+    box-shadow: inset 0 0 15px rgb(0 0 0 / 20%);
+}
+#add-item-button {
+    position: fixed;
+    bottom: 24px;
+    top: 80%;
+    right: 0;
+    left: 0;
+    margin: auto;
+    z-index: 100;
+    width: 54px;
+    height: 54px;
+}
+#gradient-overlay{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 12%;
+    background: linear-gradient(to bottom, rgba(222, 220, 213, 0) 0%, #DEDCD5 100%);
+    pointer-events: none;
+    z-index: 5;
+}
+.hidden {
+    display: none;
+}
+.btnDown {
+    background-color: #ffff;
+    border: 3px solid #DEDCD5;
+}
+#emptyDiv {
+    height: 60px;
+}
+#dialog[open]{
+    align-self: center;
+    justify-self: center;
+    border: none;
+    border-radius: 20px;
+}
+#modalWin {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    width: 430px;
+}
+#dialog input{
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+
+    font: inherit;
+    color: inherit;
+
+    box-sizing: border-box;
+}
+#dialog input[type='number']::-webkit-outer-spin-button,
+#dialog input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+#dialog input[type='number']{
+    width: 32px;
+    height: 32px;
+    text-align: center;
+}
+#quantityContainer{
+    display: flex;
+    flex-direction: row;
+}
+
+#dialog .container{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+#dialog div {
+    gap: 10px;
+    align-items: start;
+}
+#dialog #itemInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+#changeImg {
+    background-color: #2F2F2F;
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+#dialog #confirmBtn {
+    width: 100%;
+}
+
+
+@media (max-width: 768px) {
+    #grocery-list {
+        columns: 3;
+    }
+    #grocery-list.list-view {
+        columns: 1;
+    }
+}
